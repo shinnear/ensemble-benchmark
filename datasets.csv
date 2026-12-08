@@ -1,0 +1,17 @@
+id,name,path,target,positive,drop,header,source_hint
+D1,Heart Disease Comprehensive,data/heart_disease_comprehensive.csv,target,1,,yes,github-mirror:heart_statlog_cleveland_hungary_final-1190-rows
+D2,Heart Attack Possibility,data/heart_attack.csv,output,1,,yes,github-mirror:hasansust32-heart-attack-analysis-303-rows
+D3,Heart Disease johnsmith88,data/heart_cleveland.csv,target,1,,yes,github-mirror:Ishrak30-heart-disease-dataset-1025-rows
+D4,Heart Failure Prediction,data/heart_failure_clinical.csv,DEATH_EVENT,1,,yes,uci:heart-failure-clinical-records-dataset-299-rows
+D5,UCI Liver Disorders BUPA,data/bupa.csv,6,2,,no,uci-old-mirror:liver-disorders-bupa-345-rows-headerless-7-col
+D6,UCI ILPD Indian Liver,data/ilpd.csv,Selector,1,,yes,uci:ilpd-indian-liver-patient-dataset-583-rows
+D7,COVID-19 Liver Cancer,data/covid_liver.csv,Alive_Dead,Dead,"Survival_fromMDM",yes,kaggle:fedesoriano-covid19-effect-on-liver-cancer-450-rows
+D8,UCI Early-Stage Diabetes,data/diabetes_early.csv,class,Positive,,yes,uci:early-stage-diabetes-risk-prediction-520-rows
+D9,Diabetes Pima KNN,data/diabetes_pima.csv,Outcome,1,,yes,github-mirror:jbrownlee-pima-indians-diabetes-database-768-rows
+D10,Diabetes Dataset 2019,data/diabetes_2019.csv,Diabetic,yes,,yes,kaggle:tigganeha4-diabetes-dataset-2019-952-rows
+D11,Diabetic Retinopathy Debrecen,data/diabetic_retinopathy.csv,Class,1,,yes,uci:diabetic-retinopathy-debrecen-1151-rows-named-header
+D12,CKD mansoordaku,data/ckd_mansoordaku.csv,classification,ckd,id,yes,github-mirror:aiplanethub-ckd-400-rows
+D13,CKD abhia1999,data/ckd_abhia1999.csv,class,ckd,,yes,github-mirror:Mystic-Valley-CKD-400-rows
+D14,Kidney Stone,data/kidney_stone_kaggle.csv,target,1,"Unnamed: 0",yes,kaggle:harshghadiya-kidneystone-90-rows
+D15,HAM10000 Skin Cancer,data/HAM10000_metadata.csv,dx,,"image_id|lesion_id|dx_type",yes,github-mirror:Prishabhanot-HAM10000-metadata-10015-rows-multiclass
+D16,UCI Dermatology,data/dermatology.csv,class,,,yes,uci:dermatology-366-rows-multiclass-named-header

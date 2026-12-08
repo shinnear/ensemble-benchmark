@@ -1,0 +1,17 @@
+# Data files — download via download_uci.py / download_kaggle3.py
+data/*
+!data/.gitkeep
+
+# Generated results — reproduce by running ensemble_benchmark.py then final_analysis
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
